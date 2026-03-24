@@ -96,6 +96,9 @@
         transform: translateY(-2px);
     }
 
+    .menu-toggle {
+        display: none;
+    }
 
     /* ===================== */
     /* HERO */
@@ -1187,4 +1190,144 @@
             opacity: 0;
             transform: translateY(-50px);
         }
+    }
+
+
+    @media (max-width: 768px) {
+        header {
+            height: 60px;
+            /* 🔥 ESSENCIAL */
+            padding: 0 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* 🔥 ESCONDE MENU NORMAL */
+        header ul {
+            position: absolute;
+            top: 60px;
+            left: 0;
+            width: 100%;
+
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+
+
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(10px);
+
+            display: none;
+        }
+
+        /* MENU ATIVO */
+        header ul.active {
+            display: flex;
+        }
+
+
+        .header-container {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        /* 🔥 ESCONDE BOTÕES */
+        .logins-btn {
+            display: none;
+        }
+
+        /* 🔥 BOTÃO HAMBURGUER */
+        .menu-toggle {
+            display: block;
+            font-size: 26px;
+            color: white;
+            cursor: pointer;
+        }
+
+        .hero {
+            padding: 100px 20px 60px;
+        }
+
+
+
+        .hero-content h1 {
+            font-size: 2rem;
+        }
+
+        .hero-content p {
+            font-size: 0.95rem;
+        }
+
+        .hero-btn {
+            margin-top: 30px;
+        }
+
+        /* 🔥 ARRUMA DEVICES */
+
+
+        .device {
+            transform: none;
+            opacity: 1;
+            animation: none;
+        }
+
+        .device::before {
+            display: none;
+        }
+
+
+        .devices {
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            max-width: 350px;
+            margin: 0 auto;
+        }
+
+        .device {
+            position: relative;
+            animation: none;
+            opacity: 1;
+            transform: none;
+        }
+
+        .device::before {
+            display: none;
+        }
+
+        /* 🔥 LINHA DE CIMA (tablet + celular) */
+        .tablet-box,
+        .phone-box {
+            display: inline-block;
+        }
+
+        .bottom-devices {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            gap: 10px;
+            margin-top: -30px;
+        }
+
+        /* TAMANHOS */
+        .tablet-box {
+            width: 220px;
+        }
+
+        .phone-box {
+            width: 190px;
+            transform: translateX(20px);
+        }
+
+        /* NOTEBOOK EMBAIXO */
+        .notebook-box {
+            transform: translateX(-20px);
+            width: 400px;
+        }
+
     }
